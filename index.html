@@ -23,24 +23,53 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Abdirahman Mohamed Ahmed Tallan",
-  "url": "https://abdirahmantallan-c4bp.vercel.app/",
-  "jobTitle": "IT Support and ICT Enthusiast",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Hargeisa"
-  },
-  "alumniOf": {
-    "@type": "EducationalOrganization",
-    "name": "Tisqaad Computer Science College"
-  },
-  "knowsAbout": [
-    "IT Support",
-    "Computer Networking",
-    "CCTV Systems",
-    "Biometric Fingerprint Systems",
-    "Web Development"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://abdirahmantallan-c4bp.vercel.app/#person",
+      "name": "Abdirahman Mohamed Ahmed Tallan",
+      "url": "https://abdirahmantallan-c4bp.vercel.app/",
+      "jobTitle": "IT Support and ICT Enthusiast",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hargeisa",
+        "addressCountry": "SO"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Tisqaad Computer Science College"
+      },
+      "knowsAbout": [
+        "IT Support",
+        "Computer Networking",
+        "CCTV Systems",
+        "Biometric Fingerprint Systems",
+        "Web Development"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://abdirahmantallan-c4bp.vercel.app/#website",
+      "url": "https://abdirahmantallan-c4bp.vercel.app/",
+      "name": "Abdirahman Mohamed Ahmed Tallan | Professional Portfolio",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://abdirahmantallan-c4bp.vercel.app/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://abdirahmantallan-c4bp.vercel.app/#webpage",
+      "url": "https://abdirahmantallan-c4bp.vercel.app/",
+      "name": "Abdirahman Mohamed Ahmed Tallan | Professional Portfolio",
+      "isPartOf": {
+        "@id": "https://abdirahmantallan-c4bp.vercel.app/#website"
+      },
+      "about": {
+        "@id": "https://abdirahmantallan-c4bp.vercel.app/#person"
+      },
+      "inLanguage": "en"
+    }
   ]
 }
 </script>
@@ -893,7 +922,7 @@ footer {
 
 <footer>
     <p>
-        © 2026 Abdirahman Mohamed Ahmed Tallan.
+        © 2027 Abdirahman Mohamed Ahmed Tallan.
         All Rights Reserved.
     </p>
 </footer>
